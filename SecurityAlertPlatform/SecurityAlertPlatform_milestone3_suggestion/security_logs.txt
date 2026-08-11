@@ -1,0 +1,156 @@
+[LOG] 127.0.0.1:32974
+[client1] Antivirus scan completed
+<LOW> [Level-2]
+Time       : 2026-08-04 18:24:16
+Host       : CLIENT1
+Application: ANTIVIRUS
+Message    : SCAN COMPLETED
+AssignedTo : MONITOR_TEAM
+Status     : MONITORING
+Action     : Continue monitoring suspicious activity.
+
+
+[LOG] 127.0.0.1:32974
+[client1] Antivirus malware detected
+<HIGH> [Level-4]
+Time       : 2026-08-04 18:25:42
+Host       : CLIENT1
+Application: ANTIVIRUS
+Message    : MALWARE DETECTED
+AssignedTo : SECURITY_ADMIN_TEAM
+Status     : OPEN
+Action     : Block malicious source and investigate affected systems.
+
+
+[LOG] 127.0.0.1:32974
+[client1] MS_Office error in opening file
+<MEDIUM> [Level-3]
+Time       : 2026-08-04 18:26:23
+Host       : CLIENT1
+Application: MS_OFFICE
+Message    : ERROR IN OPENING FILE
+AssignedTo : SYSTEM_ADMIN_TEAM
+Status     : MONITORING
+Action     : Review authentication logs and verify user activity.
+
+
+[LOG] 127.0.0.1:36334
+[client2] VS_CODE started
+<INFO> [Level-1]
+Time       : 2026-08-04 18:29:05
+Host       : CLIENT2
+Application: VS_CODE
+Message    : STARTED
+AssignedTo : MONITOR_TEAM
+Status     : MONITORING
+Action     : No immediate action required.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Gmail Login
+<INFO> [Level-1]
+Time       : 2026-08-04 18:29:40
+Host       : CLIENT2
+Application: GMAIL
+Message    : LOGIN
+AssignedTo : MONITOR_TEAM
+Status     : MONITORING
+Action     : No immediate action required.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Mozila error occured in opening
+<MEDIUM> [Level-3]
+Time       : 2026-08-04 18:30:11
+Host       : CLIENT2
+Application: MOZILA
+Message    : ERROR OCCURED IN OPENING
+AssignedTo : SYSTEM_ADMIN_TEAM
+Status     : MONITORING
+Action     : Review authentication logs and verify user activity.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Task_Manager Warning: high cpu usage
+<MEDIUM> [Level-3]
+Time       : 2026-08-04 18:30:48
+Host       : CLIENT2
+Application: TASK_MANAGER
+Message    : WARNING: HIGH CPU USAGE
+AssignedTo : SYSTEM_ADMIN_TEAM
+Status     : MONITORING
+Action     : Review authentication logs and verify user activity.
+
+
+[LOG] 127.0.0.1:40448
+[client1] git login failed
+<MEDIUM> [Level-3]
+Time       : 2026-08-04 18:45:56
+Host       : CLIENT1
+Application: GIT
+Message    : LOGIN FAILED
+AssignedTo : SYSTEM_ADMIN_TEAM
+Status     : MONITORING
+Action     : Review authentication logs and verify user activity.
+
+
+[LOG] 127.0.0.1:45822
+[client3] Firewall Scan detected malware
+<HIGH> [Level-4]
+Time       : 2026-08-04 18:48:26
+Host       : CLIENT3
+Application: FIREWALL
+Message    : SCAN DETECTED MALWARE
+AssignedTo : SECURITY_ADMIN_TEAM
+Status     : OPEN
+Action     : Block malicious source and investigate affected systems.
+
+
+[LOG] 127.0.0.1:40448
+[client1] activator intrusion breach detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:49:50
+Host       : CLIENT1
+Application: ACTIVATOR
+Message    : INTRUSION BREACH DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+
+[LOG] 127.0.0.1:40448
+[client1] Chrome unauthorised access
+<INFO> [Level-1]
+Time       : 2026-08-04 18:50:25
+Host       : CLIENT1
+Application: CHROME
+Message    : UNAUTHORISED ACCESS
+AssignedTo : MONITOR_TEAM
+Status     : MONITORING
+Action     : No immediate action required.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Defender attacked detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:51:13
+Host       : CLIENT2
+Application: DEFENDER
+Message    : ATTACKED DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Antivirus ransomware detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:51:44
+Host       : CLIENT2
+Application: ANTIVIRUS
+Message    : RANSOMWARE DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+

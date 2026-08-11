@@ -1,0 +1,13 @@
+=====================================
+ Security Incident Report
+=====================================
+
+Total Events      : 13
+INFO Events       : 3
+LOW Events        : 1
+MEDIUM Events     : 4
+HIGH Events       : 2
+CRITICAL Events   : 3
+
+Total Alerts      : 5
+Total Incidents   : 5

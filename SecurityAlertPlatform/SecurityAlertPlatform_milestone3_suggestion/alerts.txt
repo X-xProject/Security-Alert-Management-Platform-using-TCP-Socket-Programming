@@ -1,0 +1,85 @@
+[LOG] 127.0.0.1:32974
+[client1] Antivirus malware detected
+<HIGH> [Level-4]
+Time       : 2026-08-04 18:25:42
+Host       : CLIENT1
+Application: ANTIVIRUS
+Message    : MALWARE DETECTED
+AssignedTo : SECURITY_ADMIN_TEAM
+Status     : OPEN
+Action     : Block malicious source and investigate affected systems.
+
+******** ALERT GENERATED ********
+Assigned Team : SECURITY_ADMIN_TEAM
+Status        : OPEN
+Suggested Fix : Block malicious source and investigate affected systems.
+
+
+[LOG] 127.0.0.1:45822
+[client3] Firewall Scan detected malware
+<HIGH> [Level-4]
+Time       : 2026-08-04 18:48:26
+Host       : CLIENT3
+Application: FIREWALL
+Message    : SCAN DETECTED MALWARE
+AssignedTo : SECURITY_ADMIN_TEAM
+Status     : OPEN
+Action     : Block malicious source and investigate affected systems.
+
+******** ALERT GENERATED ********
+Assigned Team : SECURITY_ADMIN_TEAM
+Status        : OPEN
+Suggested Fix : Block malicious source and investigate affected systems.
+
+
+[LOG] 127.0.0.1:40448
+[client1] activator intrusion breach detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:49:50
+Host       : CLIENT1
+Application: ACTIVATOR
+Message    : INTRUSION BREACH DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+******** ALERT GENERATED ********
+Assigned Team : SOC_TEAM
+Status        : OPEN
+Suggested Fix : Isolate affected host immediately and begin incident response.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Defender attacked detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:51:13
+Host       : CLIENT2
+Application: DEFENDER
+Message    : ATTACKED DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+******** ALERT GENERATED ********
+Assigned Team : SOC_TEAM
+Status        : OPEN
+Suggested Fix : Isolate affected host immediately and begin incident response.
+
+
+[LOG] 127.0.0.1:36334
+[client2] Antivirus ransomware detected
+<CRITICAL> [Level-5]
+Time       : 2026-08-04 18:51:44
+Host       : CLIENT2
+Application: ANTIVIRUS
+Message    : RANSOMWARE DETECTED
+AssignedTo : SOC_TEAM
+Status     : OPEN
+Action     : Isolate affected host immediately and begin incident response.
+
+******** ALERT GENERATED ********
+Assigned Team : SOC_TEAM
+Status        : OPEN
+Suggested Fix : Isolate affected host immediately and begin incident response.
+
+
